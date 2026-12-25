@@ -1,0 +1,27 @@
+"""API description of this add-on, read by ta_core."""
+ADDON = "TA-observability_config_backup_for_splunk"
+ROOT = "ta_observability_config_backup_for_splunk"
+STREAMS = {'observability_config_backup_detectors': {'sourcetype': 'o11y:config',
+                                           'spec': {'handler': 'config_snapshot',
+                                                    'kind': 'detector',
+                                                    'url': '{url}/v2/detector',
+                                                    'headers': {'X-SF-TOKEN': '{api_token}'},
+                                                    'time': 'time'}},
+ 'observability_config_backup_dashboards': {'sourcetype': 'o11y:config',
+                                            'spec': {'handler': 'config_snapshot',
+                                                     'kind': 'dashboard',
+                                                     'url': '{url}/v2/dashboard',
+                                                     'headers': {'X-SF-TOKEN': '{api_token}'},
+                                                     'time': 'time'}},
+ 'observability_config_backup_dashboard_groups': {'sourcetype': 'o11y:config',
+                                                  'spec': {'handler': 'config_snapshot',
+                                                           'kind': 'dashboard_group',
+                                                           'url': '{url}/v2/dashboardgroup',
+                                                           'headers': {'X-SF-TOKEN': '{api_token}'},
+                                                           'time': 'time'}},
+ 'observability_config_backup_charts': {'sourcetype': 'o11y:config',
+                                        'spec': {'handler': 'config_snapshot',
+                                                 'kind': 'chart',
+                                                 'url': '{url}/v2/chart',
+                                                 'headers': {'X-SF-TOKEN': '{api_token}'},
+                                                 'time': 'time'}}}
