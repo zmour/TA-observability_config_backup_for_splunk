@@ -2,7 +2,7 @@
     "openapi": "3.0.0",
     "info": {
         "title": "TA-observability_config_backup_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "description": "Observability Config Backup Add-on for Splunk",
         "contact": {
             "name": "Ali Zemour",
